@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-02T17:55Z",
+ "generatedAt": "2026-12-02T21:44Z",
  "countries": [
   {
    "code": "US",
@@ -87,7 +87,7 @@
    "name": "Japan",
    "index": "Nikkei 225",
    "file": "JP.json",
-   "asOf": "2026-12-01",
+   "asOf": "2026-12-02",
    "n": 224,
    "priced": 224
   },
@@ -96,7 +96,7 @@
    "name": "Hong Kong",
    "index": "Hang Seng",
    "file": "HK.json",
-   "asOf": "2026-12-01",
+   "asOf": "2026-12-02",
    "n": 85,
    "priced": 85
   }
