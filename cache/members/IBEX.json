@@ -4,8 +4,8 @@
 "n": "ACS",
 "s": "Construction",
 "y": "ACS.MC",
-"sh": 259974536.0,
-"shAt": "2026-11-25",
+"sh": 259824858.0,
+"shAt": "2026-12-02",
 "ys": "Industrials",
 "yn": "ACS, Actividades de Construcción y Servicios, S.A.",
 "alts": [
@@ -18,7 +18,7 @@
 "s": "Steel",
 "y": "ACX.MC",
 "sh": 249158749.0,
-"shAt": "2026-11-25",
+"shAt": "2026-12-02",
 "ys": "Basic Materials",
 "yn": "Acerinox, S.A.",
 "alts": [
@@ -31,7 +31,7 @@
 "s": "Tourism",
 "y": "AMS.MC",
 "sh": 419991910.0,
-"shAt": "2026-11-25",
+"shAt": "2026-12-02",
 "ys": "Technology",
 "yn": "Amadeus IT Group, S.A.",
 "alts": [
@@ -44,7 +44,7 @@
 "s": "Construction",
 "y": "ANA.MC",
 "sh": 53204475.0,
-"shAt": "2026-11-25",
+"shAt": "2026-12-02",
 "ys": "Industrials",
 "yn": "Acciona, S.A.",
 "alts": [
@@ -57,7 +57,7 @@
 "s": "Energy",
 "y": "ANE.MC",
 "sh": 324549450.0,
-"shAt": "2026-11-25",
+"shAt": "2026-12-02",
 "ys": "Utilities",
 "yn": "Corporación Acciona Energías Renovables, S.A.",
 "alts": [
@@ -69,8 +69,8 @@
 "n": "BBVA",
 "s": "Financial Services",
 "y": "BBVA.MC",
-"sh": 5454903940.0,
-"shAt": "2026-11-25",
+"sh": 5470660457.0,
+"shAt": "2026-12-02",
 "ys": "Financial Services",
 "yn": "Banco Bilbao Vizcaya Argentaria, S.A.",
 "alts": [
@@ -83,7 +83,7 @@
 "s": "Financial Services",
 "y": "BKT.MC",
 "sh": 898696272.0,
-"shAt": "2026-11-25",
+"shAt": "2026-12-02",
 "ys": "Financial Services",
 "yn": "Bankinter, S.A.",
 "alts": [
@@ -95,8 +95,8 @@
 "n": "CaixaBank",
 "s": "Financial Services",
 "y": "CABK.MC",
-"sh": 6938152980.0,
-"shAt": "2026-11-25",
+"sh": 6937169065.0,
+"shAt": "2026-12-02",
 "ys": "Financial Services",
 "yn": "CaixaBank, S.A.",
 "alts": [
@@ -109,7 +109,7 @@
 "s": "Telecommunications",
 "y": "CLNX.MC",
 "sh": 655498200.0,
-"shAt": "2026-11-25",
+"shAt": "2026-12-02",
 "ys": "Real Estate",
 "yn": "Cellnex Telecom, S.A.",
 "alts": [
@@ -122,7 +122,7 @@
 "s": "Real Estate",
 "y": "COL.MC",
 "sh": 626091410.0,
-"shAt": "2026-11-25",
+"shAt": "2026-12-02",
 "ys": "Real Estate",
 "yn": "Colonial SFL, Socimi S. A.",
 "alts": [
@@ -135,7 +135,7 @@
 "s": "Aviation",
 "y": "AENA.MC",
 "sh": 1500000000.0,
-"shAt": "2026-11-25",
+"shAt": "2026-12-02",
 "ys": "Industrials",
 "yn": "Aena S.M.E., S.A.",
 "alts": [
@@ -147,8 +147,8 @@
 "n": "Endesa",
 "s": "Energy",
 "y": "ELE.MC",
-"sh": 1014650934.0,
-"shAt": "2026-11-25",
+"sh": 1014334390.0,
+"shAt": "2026-12-02",
 "ys": "Utilities",
 "yn": "Endesa, S.A.",
 "alts": [
@@ -161,7 +161,7 @@
 "s": "Energy",
 "y": "ENG.MC",
 "sh": 260298033.0,
-"shAt": "2026-11-25",
+"shAt": "2026-12-02",
 "ys": "Utilities",
 "yn": "Enagás, S.A.",
 "alts": [
@@ -174,7 +174,7 @@
 "s": "Manufacturing",
 "y": "FDR.MC",
 "sh": 187821605.0,
-"shAt": "2026-11-25",
+"shAt": "2026-12-02",
 "ys": "Consumer Cyclical",
 "yn": "Fluidra, S.A.",
 "alts": [
@@ -186,8 +186,8 @@
 "n": "Ferrovial",
 "s": "Infrastructure",
 "y": "FER.MC",
-"sh": 718242155.0,
-"shAt": "2026-11-25",
+"sh": 717967155.0,
+"shAt": "2026-12-02",
 "ys": "Industrials",
 "yn": "Ferrovial N.V.",
 "alts": [
@@ -199,8 +199,8 @@
 "n": "Grifols",
 "s": "Pharmaceuticals",
 "y": "GRF.MC",
-"sh": 422357065.0,
-"shAt": "2026-11-25",
+"sh": 680650875.0,
+"shAt": "2026-12-02",
 "ys": "Healthcare",
 "yn": "Grifols, S.A.",
 "alts": [
@@ -212,8 +212,8 @@
 "n": "International Airlines Group",
 "s": "Aviation",
 "y": "IAG.MC",
-"sh": 4320844672.0,
-"shAt": "2026-11-25",
+"sh": 4316735550.0,
+"shAt": "2026-12-02",
 "ys": "Industrials",
 "yn": "International Consolidated Airlines Group S.A.",
 "alts": [
@@ -226,7 +226,7 @@
 "s": "Energy",
 "y": "IBE.MC",
 "sh": 6638144188.0,
-"shAt": "2026-11-25",
+"shAt": "2026-12-02",
 "ys": "Utilities",
 "yn": "Iberdrola, S.A.",
 "alts": [
@@ -239,7 +239,7 @@
 "s": "Information Technology",
 "y": "IDR.MC",
 "sh": 174730024.0,
-"shAt": "2026-11-25",
+"shAt": "2026-12-02",
 "ys": "Technology",
 "yn": "Indra Sistemas, S.A.",
 "alts": [
@@ -252,7 +252,7 @@
 "s": "Textile",
 "y": "ITX.MC",
 "sh": 3115009210.0,
-"shAt": "2026-11-25",
+"shAt": "2026-12-02",
 "ys": "Consumer Cyclical",
 "yn": "Industria de Diseño Textil, S.A.",
 "alts": [
@@ -265,7 +265,7 @@
 "s": "Logistics",
 "y": "LOG.MC",
 "sh": 132167686.0,
-"shAt": "2026-11-25",
+"shAt": "2026-12-02",
 "ys": "Industrials",
 "yn": "Logista Integral, S.A.",
 "alts": [
@@ -278,7 +278,7 @@
 "s": "Insurance",
 "y": "MAP.MC",
 "sh": 3069320685.0,
-"shAt": "2026-11-25",
+"shAt": "2026-12-02",
 "ys": "Financial Services",
 "yn": "Mapfre, S.A.",
 "alts": [
@@ -291,7 +291,7 @@
 "s": "Real Estate",
 "y": "MRL.MC",
 "sh": 619182865.0,
-"shAt": "2026-11-25",
+"shAt": "2026-12-02",
 "ys": "Real Estate",
 "yn": "MERLIN Properties SOCIMI, S.A.",
 "alts": [
@@ -304,7 +304,7 @@
 "s": "Steel",
 "y": "MTS.MC",
 "sh": 751935008.0,
-"shAt": "2026-11-25",
+"shAt": "2026-12-02",
 "ys": "Basic Materials",
 "yn": "ArcelorMittal S.A.",
 "alts": [
@@ -317,7 +317,7 @@
 "s": "Energy",
 "y": "NTGY.MC",
 "sh": 926393571.0,
-"shAt": "2026-11-25",
+"shAt": "2026-12-02",
 "ys": "Utilities",
 "yn": "Naturgy Energy Group, S.A.",
 "alts": [
@@ -329,8 +329,8 @@
 "n": "Puig",
 "s": "Clothes and Cosmetics",
 "y": "PUIG.MC",
-"sh": 169924767.0,
-"shAt": "2026-11-25",
+"sh": 563292115.0,
+"shAt": "2026-12-02",
 "ys": "Consumer Defensive",
 "yn": "Puig Brands, S.A.",
 "alts": [
@@ -343,7 +343,7 @@
 "s": "Energy",
 "y": "RED.MC",
 "sh": 539595901.0,
-"shAt": "2026-11-25",
+"shAt": "2026-12-02",
 "ys": "Utilities",
 "yn": "Redeia Corporación, S.A.",
 "alts": [
@@ -355,8 +355,8 @@
 "n": "Repsol",
 "s": "Oil and Gas",
 "y": "REP.MC",
-"sh": 1059282042.0,
-"shAt": "2026-11-25",
+"sh": 1053717660.0,
+"shAt": "2026-12-02",
 "ys": "Energy",
 "yn": "Repsol, S.A.",
 "alts": [
@@ -369,7 +369,7 @@
 "s": "Pharmaceuticals",
 "y": "ROVI.MC",
 "sh": 51143123.0,
-"shAt": "2026-11-25",
+"shAt": "2026-12-02",
 "ys": "Healthcare",
 "yn": "Laboratorios Farmaceuticos Rovi, S.A.",
 "alts": [
@@ -381,8 +381,8 @@
 "n": "Banco Sabadell",
 "s": "Financial Services",
 "y": "SAB.MC",
-"sh": 4680778488.0,
-"shAt": "2026-11-25",
+"sh": 4676102788.0,
+"shAt": "2026-12-02",
 "ys": "Financial Services",
 "yn": "Banco de Sabadell, S.A.",
 "alts": [
@@ -395,7 +395,7 @@
 "s": "Financial Services",
 "y": "SAN.MC",
 "sh": 14405887701.0,
-"shAt": "2026-11-25",
+"shAt": "2026-12-02",
 "ys": "Financial Services",
 "yn": "Banco Santander, S.A.",
 "alts": [
@@ -408,7 +408,7 @@
 "s": "Construction",
 "y": "SCYR.MC",
 "sh": 795131069.0,
-"shAt": "2026-11-25",
+"shAt": "2026-12-02",
 "ys": "Industrials",
 "yn": "Sacyr, S.A.",
 "alts": [
@@ -421,7 +421,7 @@
 "s": "Solar Energy",
 "y": "SLR.MC",
 "sh": 131646263.0,
-"shAt": "2026-11-25",
+"shAt": "2026-12-02",
 "ys": "Utilities",
 "yn": "Solaria Energía y Medio Ambiente, S.A.",
 "alts": [
@@ -434,7 +434,7 @@
 "s": "Telecommunications",
 "y": "TEF.MC",
 "sh": 5628254398.0,
-"shAt": "2026-11-25",
+"shAt": "2026-12-02",
 "ys": "Communication Services",
 "yn": "Telefónica, S.A.",
 "alts": [
@@ -447,7 +447,7 @@
 "s": "Financial Services",
 "y": "UNI.MC",
 "sh": 2569572211.0,
-"shAt": "2026-11-25",
+"shAt": "2026-12-02",
 "ys": "Financial Services",
 "yn": "Unicaja Banco, S.A.",
 "alts": [

@@ -1,21 +1,21 @@
 {
- "generatedAt": "2026-12-01T16:17Z",
+ "generatedAt": "2026-12-02T17:55Z",
  "countries": [
   {
    "code": "US",
    "name": "United States",
    "index": "S&P 500",
    "file": "US.json",
-   "asOf": "2026-12-01",
+   "asOf": "2026-12-02",
    "n": 503,
-   "priced": 503
+   "priced": 501
   },
   {
    "code": "ES",
    "name": "Spain",
    "index": "IBEX 35",
    "file": "ES.json",
-   "asOf": "2026-12-01",
+   "asOf": "2026-12-02",
    "n": 35,
    "priced": 35
   },
@@ -24,7 +24,7 @@
    "name": "United Kingdom",
    "index": "FTSE 100",
    "file": "UK.json",
-   "asOf": "2026-12-01",
+   "asOf": "2026-12-02",
    "n": 100,
    "priced": 100
   },
@@ -33,7 +33,7 @@
    "name": "Mexico",
    "index": "S&P/BMV IPC",
    "file": "MX.json",
-   "asOf": "2026-12-01",
+   "asOf": "2026-12-02",
    "n": 35,
    "priced": 35
   },
@@ -42,7 +42,7 @@
    "name": "Brazil",
    "index": "Ibovespa",
    "file": "BR.json",
-   "asOf": "2026-12-01",
+   "asOf": "2026-12-02",
    "n": 76,
    "priced": 75
   },
@@ -51,7 +51,7 @@
    "name": "Germany",
    "index": "DAX 40",
    "file": "DE.json",
-   "asOf": "2026-12-01",
+   "asOf": "2026-12-02",
    "n": 40,
    "priced": 40
   },
@@ -60,7 +60,7 @@
    "name": "France",
    "index": "CAC 40",
    "file": "FR.json",
-   "asOf": "2026-12-01",
+   "asOf": "2026-12-02",
    "n": 40,
    "priced": 40
   },
@@ -69,7 +69,7 @@
    "name": "Netherlands",
    "index": "AEX",
    "file": "NL.json",
-   "asOf": "2026-12-01",
+   "asOf": "2026-12-02",
    "n": 25,
    "priced": 25
   },
@@ -78,7 +78,7 @@
    "name": "Switzerland",
    "index": "SMI",
    "file": "CH.json",
-   "asOf": "2026-12-01",
+   "asOf": "2026-12-02",
    "n": 20,
    "priced": 20
   },
@@ -87,7 +87,7 @@
    "name": "Japan",
    "index": "Nikkei 225",
    "file": "JP.json",
-   "asOf": "2026-11-30",
+   "asOf": "2026-12-01",
    "n": 224,
    "priced": 224
   },
@@ -96,7 +96,7 @@
    "name": "Hong Kong",
    "index": "Hang Seng",
    "file": "HK.json",
-   "asOf": "2026-11-30",
+   "asOf": "2026-12-01",
    "n": 85,
    "priced": 85
   }

@@ -4,8 +4,8 @@
 "n": "3i",
 "s": "Investment Banking and Brokerage Services",
 "y": "III.L",
-"sh": 1011775950.0,
-"shAt": "2026-11-25",
+"sh": 1011134523.0,
+"shAt": "2026-12-02",
 "ys": "Financial Services",
 "yn": "3i Group Ord",
 "alts": [
@@ -18,7 +18,7 @@
 "s": "Investment Banking and Brokerage Services",
 "y": "ABDN.L",
 "sh": 1790943876.0,
-"shAt": "2026-11-25",
+"shAt": "2026-12-02",
 "ys": "Financial Services",
 "yn": "Aberdeen Group Plc",
 "alts": [
@@ -31,7 +31,7 @@
 "s": "Non-life Insurance",
 "y": "ADM.L",
 "sh": 299792457.0,
-"shAt": "2026-11-25",
+"shAt": "2026-12-02",
 "ys": "Financial Services",
 "yn": "Admiral Group plc",
 "alts": [
@@ -43,8 +43,8 @@
 "n": "Airtel Africa",
 "s": "Telecommunications Service Providers",
 "y": "AAF.L",
-"sh": 3620832598.0,
-"shAt": "2026-11-25",
+"sh": 3612195540.0,
+"shAt": "2026-12-02",
 "ys": "Communication Services",
 "yn": "Airtel Africa Plc",
 "alts": [
@@ -57,7 +57,7 @@
 "s": "Closed End Investments",
 "y": "ALW.L",
 "sh": 361775276.0,
-"shAt": "2026-11-25",
+"shAt": "2026-12-02",
 "yn": "Alliance Witan Ord",
 "alts": [
 "ALW.L"
@@ -69,7 +69,7 @@
 "s": "Industrial Metals and Mining",
 "y": "AAL.L",
 "sh": 1071487947.0,
-"shAt": "2026-11-25",
+"shAt": "2026-12-02",
 "ys": "Basic Materials",
 "yn": "Anglo American plc",
 "alts": [
@@ -82,7 +82,7 @@
 "s": "Industrial Metals and Mining",
 "y": "ANTO.L",
 "sh": 985856695.0,
-"shAt": "2026-11-25",
+"shAt": "2026-12-02",
 "ys": "Basic Materials",
 "yn": "Antofagasta plc",
 "alts": [
@@ -95,7 +95,7 @@
 "s": "Food Producers",
 "y": "ABF.L",
 "sh": 699557272.0,
-"shAt": "2026-11-25",
+"shAt": "2026-12-02",
 "ys": "Consumer Defensive",
 "yn": "Associated British Foods plc",
 "alts": [
@@ -107,8 +107,8 @@
 "n": "AstraZeneca",
 "s": "Pharmaceuticals, Biotechnology and Marijuana Producers",
 "y": "AZN.L",
-"sh": 1550917690.0,
-"shAt": "2026-11-25",
+"sh": 1550924624.0,
+"shAt": "2026-12-02",
 "ys": "Healthcare",
 "yn": "AstraZeneca PLC",
 "alts": [
@@ -120,8 +120,8 @@
 "n": "Autotrader Group",
 "s": "Software and Computer Services",
 "y": "AUTO.L",
-"sh": 757666414.0,
-"shAt": "2026-11-25",
+"sh": 755840240.0,
+"shAt": "2026-12-02",
 "ys": "Communication Services",
 "yn": "Autotrader Group plc",
 "alts": [
@@ -134,7 +134,7 @@
 "s": "Life Insurance",
 "y": "AV.L",
 "sh": 2991051023.0,
-"shAt": "2026-11-25",
+"shAt": "2026-12-02",
 "ys": "Financial Services",
 "yn": "Aviva plc",
 "alts": [
@@ -146,8 +146,8 @@
 "n": "Babcock International",
 "s": "Aerospace and Defense",
 "y": "BAB.L",
-"sh": 486171145.0,
-"shAt": "2026-11-25",
+"sh": 486038297.0,
+"shAt": "2026-12-02",
 "ys": "Industrials",
 "yn": "Babcock International Group PLC",
 "alts": [
@@ -159,8 +159,8 @@
 "n": "BAE Systems",
 "s": "Aerospace and Defense",
 "y": "BA.L",
-"sh": 2922302850.0,
-"shAt": "2026-11-25",
+"sh": 2921722480.0,
+"shAt": "2026-12-02",
 "ys": "Industrials",
 "yn": "BAE Systems plc",
 "alts": [
@@ -172,8 +172,8 @@
 "n": "Balfour Beatty",
 "s": "Construction and Materials",
 "y": "BBY.L",
-"sh": 465009731.0,
-"shAt": "2026-11-25",
+"sh": 464429205.0,
+"shAt": "2026-12-02",
 "ys": "Industrials",
 "yn": "Balfour Beatty plc",
 "alts": [
@@ -185,8 +185,8 @@
 "n": "Barclays",
 "s": "Banks",
 "y": "BARC.L",
-"sh": 13262172372.0,
-"shAt": "2026-11-25",
+"sh": 13246372687.0,
+"shAt": "2026-12-02",
 "ys": "Financial Services",
 "yn": "Barclays PLC",
 "alts": [
@@ -198,8 +198,8 @@
 "n": "Barratt Redrow",
 "s": "Household Goods and Home Construction",
 "y": "BTRW.L",
-"sh": 1348335192.0,
-"shAt": "2026-11-25",
+"sh": 1344299650.0,
+"shAt": "2026-12-02",
 "ys": "Consumer Cyclical",
 "yn": "Barratt Redrow plc",
 "alts": [
@@ -211,8 +211,8 @@
 "n": "BP",
 "s": "Non-Renewable Energy",
 "y": "BP.L",
-"sh": 15453912643.0,
-"shAt": "2026-11-25",
+"sh": 15454275602.0,
+"shAt": "2026-12-02",
 "ys": "Energy",
 "yn": "BP p.l.c.",
 "alts": [
@@ -224,8 +224,8 @@
 "n": "British American Tobacco",
 "s": "Tobacco",
 "y": "BATS.L",
-"sh": 2146818478.0,
-"shAt": "2026-11-25",
+"sh": 2146332351.0,
+"shAt": "2026-12-02",
 "ys": "Consumer Defensive",
 "yn": "British American Tobacco p.l.c.",
 "alts": [
@@ -237,8 +237,8 @@
 "n": "British Land",
 "s": "Real Estate Investment Trusts",
 "y": "BLND.L",
-"sh": 1025249042.0,
-"shAt": "2026-11-25",
+"sh": 1025301348.0,
+"shAt": "2026-12-02",
 "ys": "Real Estate",
 "yn": "British Land Company PLC",
 "alts": [
@@ -251,7 +251,7 @@
 "s": "Telecommunications Service Providers",
 "y": "BT-A.L",
 "sh": 9853621250.0,
-"shAt": "2026-11-25",
+"shAt": "2026-12-02",
 "ys": "Communication Services",
 "yn": "BT Group plc",
 "alts": [
@@ -263,8 +263,8 @@
 "n": "Bunzl",
 "s": "General Industrials",
 "y": "BNZL.L",
-"sh": 311298714.0,
-"shAt": "2026-11-25",
+"sh": 310829081.0,
+"shAt": "2026-12-02",
 "ys": "Industrials",
 "yn": "Bunzl plc",
 "alts": [
@@ -276,8 +276,8 @@
 "n": "Burberry Group",
 "s": "Personal Goods",
 "y": "BRBY.L",
-"sh": 357656580.0,
-"shAt": "2026-11-25",
+"sh": 357659128.0,
+"shAt": "2026-12-02",
 "ys": "Consumer Cyclical",
 "yn": "Burberry Group plc",
 "alts": [
@@ -289,8 +289,8 @@
 "n": "Centrica",
 "s": "Gas, Water and Multi-utilities",
 "y": "CNA.L",
-"sh": 4529179270.0,
-"shAt": "2026-11-25",
+"sh": 4529190379.0,
+"shAt": "2026-12-02",
 "ys": "Utilities",
 "yn": "Centrica plc",
 "alts": [
@@ -302,8 +302,8 @@
 "n": "Coca-Cola Europacific Partners",
 "s": "Beverages",
 "y": "CCEP.L",
-"sh": 438468164.0,
-"shAt": "2026-11-25",
+"sh": 438004164.0,
+"shAt": "2026-12-02",
 "ys": "Consumer Defensive",
 "yn": "Coca-Cola Europacific Partners PLC",
 "alts": [
@@ -315,8 +315,8 @@
 "n": "Coca-Cola HBC",
 "s": "Beverages",
 "y": "CCH.L",
-"sh": 364464550.0,
-"shAt": "2026-11-25",
+"sh": 385492226.0,
+"shAt": "2026-12-02",
 "ys": "Consumer Defensive",
 "yn": "Coca-Cola HBC AG",
 "alts": [
@@ -329,7 +329,7 @@
 "s": "Consumer Services",
 "y": "CPG.L",
 "sh": 1700320665.0,
-"shAt": "2026-11-25",
+"shAt": "2026-12-02",
 "ys": "Consumer Cyclical",
 "yn": "Compass Group PLC",
 "alts": [
@@ -342,7 +342,7 @@
 "s": "Software and Computer Services",
 "y": "CCC.L",
 "sh": 104948626.0,
-"shAt": "2026-11-25",
+"shAt": "2026-12-02",
 "ys": "Technology",
 "yn": "Computacenter plc",
 "alts": [
@@ -355,7 +355,7 @@
 "s": "Medical Equipment and Services",
 "y": "CTEC.L",
 "sh": 1905266125.0,
-"shAt": "2026-11-25",
+"shAt": "2026-12-02",
 "ys": "Healthcare",
 "yn": "Convatec Group PLC",
 "alts": [
@@ -380,8 +380,8 @@
 "n": "DCC Energy",
 "s": "Industrial Support Services",
 "y": "DCC.L",
-"sh": 85448992.0,
-"shAt": "2026-11-25",
+"sh": 85468822.0,
+"shAt": "2026-12-02",
 "ys": "Energy",
 "yn": "DCC Energy plc",
 "alts": [
@@ -394,7 +394,7 @@
 "s": "Beverages",
 "y": "DGE.L",
 "sh": 2227591734.0,
-"shAt": "2026-11-25",
+"shAt": "2026-12-02",
 "ys": "Consumer Defensive",
 "yn": "Diageo plc",
 "alts": [
@@ -406,8 +406,8 @@
 "n": "Diploma",
 "s": "Industrial Support Services",
 "y": "DPLM.L",
-"sh": 134094839.0,
-"shAt": "2026-11-25",
+"sh": 134566456.0,
+"shAt": "2026-12-02",
 "ys": "Industrials",
 "yn": "Diploma PLC",
 "alts": [
@@ -420,7 +420,7 @@
 "s": "Travel and Leisure",
 "y": "EZJ.L",
 "sh": 747526182.0,
-"shAt": "2026-11-25",
+"shAt": "2026-12-02",
 "ys": "Industrials",
 "yn": "easyJet plc",
 "alts": [
@@ -432,8 +432,8 @@
 "n": "Endeavour Mining",
 "s": "Precious Metals and Mining",
 "y": "EDV.L",
-"sh": 241025722.0,
-"shAt": "2026-11-25",
+"sh": 240403401.0,
+"shAt": "2026-12-02",
 "ys": "Basic Materials",
 "yn": "Endeavour Mining plc",
 "alts": [
@@ -445,8 +445,8 @@
 "n": "Experian",
 "s": "Industrial Support Services",
 "y": "EXPN.L",
-"sh": 876063405.0,
-"shAt": "2026-11-25",
+"sh": 874752083.0,
+"shAt": "2026-12-02",
 "ys": "Industrials",
 "yn": "Experian plc",
 "alts": [
@@ -459,7 +459,7 @@
 "s": "Closed End Investments",
 "y": "FCIT.L",
 "sh": 1849134877.0,
-"shAt": "2026-11-25",
+"shAt": "2026-12-02",
 "yn": "F&C Investment Trust Ord",
 "alts": [
 "FCIT.L"
@@ -483,8 +483,8 @@
 "n": "Games Workshop",
 "s": "Leisure Goods",
 "y": "GAW.L",
-"sh": 33079475.0,
-"shAt": "2026-11-25",
+"sh": 33087058.0,
+"shAt": "2026-12-02",
 "ys": "Consumer Cyclical",
 "yn": "Games Workshop Group PLC",
 "alts": [
@@ -496,8 +496,8 @@
 "n": "Glencore",
 "s": "Industrial Metals and Mining",
 "y": "GLEN.L",
-"sh": 11696818906.0,
-"shAt": "2026-11-25",
+"sh": 11689378906.0,
+"shAt": "2026-12-02",
 "ys": "Basic Materials",
 "yn": "Glencore plc",
 "alts": [
@@ -510,7 +510,7 @@
 "s": "Pharmaceuticals, Biotechnology and Marijuana Producers",
 "y": "GSK.L",
 "sh": 4030951066.0,
-"shAt": "2026-11-25",
+"shAt": "2026-12-02",
 "ys": "Healthcare",
 "yn": "GSK plc",
 "alts": [
@@ -522,8 +522,8 @@
 "n": "Haleon",
 "s": "Pharmaceuticals, Biotechnology and Marijuana Producers",
 "y": "HLN.L",
-"sh": 8755539038.0,
-"shAt": "2026-11-25",
+"sh": 8747132985.0,
+"shAt": "2026-12-02",
 "ys": "Healthcare",
 "yn": "Haleon plc",
 "alts": [
@@ -548,8 +548,8 @@
 "n": "Hiscox",
 "s": "Non-life Insurance",
 "y": "HSX.L",
-"sh": 314128497.0,
-"shAt": "2026-11-25",
+"sh": 313474023.0,
+"shAt": "2026-12-02",
 "ys": "Financial Services",
 "yn": "Hiscox Ltd",
 "alts": [
@@ -562,7 +562,7 @@
 "s": "Retailers",
 "y": "HWDN.L",
 "sh": 540617237.0,
-"shAt": "2026-11-25",
+"shAt": "2026-12-02",
 "ys": "Consumer Cyclical",
 "yn": "Howden Joinery Group Plc",
 "alts": [
@@ -574,8 +574,8 @@
 "n": "HSBC",
 "s": "Banks",
 "y": "HSBA.L",
-"sh": 17082957306.0,
-"shAt": "2026-11-25",
+"sh": 17081607306.0,
+"shAt": "2026-12-02",
 "ys": "Financial Services",
 "yn": "HSBC Holdings plc",
 "alts": [
@@ -587,8 +587,8 @@
 "n": "ICG",
 "s": "Investment Banking and Brokerage Services",
 "y": "ICG.L",
-"sh": 270625756.0,
-"shAt": "2026-11-25",
+"sh": 285916209.0,
+"shAt": "2026-12-02",
 "ys": "Financial Services",
 "yn": "ICG plc",
 "alts": [
@@ -601,7 +601,7 @@
 "s": "Investment Banking and Brokerage Services",
 "y": "IGG.L",
 "sh": 329634415.0,
-"shAt": "2026-11-25",
+"shAt": "2026-12-02",
 "ys": "Financial Services",
 "yn": "IG Group Holdings plc",
 "alts": [
@@ -613,8 +613,8 @@
 "n": "IHG Hotels & Resorts",
 "s": "Travel and Leisure",
 "y": "IHG.L",
-"sh": 145048210.0,
-"shAt": "2026-11-25",
+"sh": 144898962.0,
+"shAt": "2026-12-02",
 "ys": "Consumer Cyclical",
 "yn": "InterContinental Hotels Group PLC",
 "alts": [
@@ -626,8 +626,8 @@
 "n": "IMI",
 "s": "Electronic and Electrical Equipment",
 "y": "IMI.L",
-"sh": 230446449.0,
-"shAt": "2026-11-25",
+"sh": 229601853.0,
+"shAt": "2026-12-02",
 "ys": "Industrials",
 "yn": "IMI plc",
 "alts": [
@@ -639,8 +639,8 @@
 "n": "Imperial Brands",
 "s": "Tobacco",
 "y": "IMB.L",
-"sh": 743916316.0,
-"shAt": "2026-11-25",
+"sh": 743639201.0,
+"shAt": "2026-12-02",
 "ys": "Consumer Defensive",
 "yn": "Imperial Brands PLC",
 "alts": [
@@ -653,7 +653,7 @@
 "s": "Media",
 "y": "INF.L",
 "sh": 1358604673.0,
-"shAt": "2026-11-25",
+"shAt": "2026-12-02",
 "ys": "Communication Services",
 "yn": "Informa plc",
 "alts": [
@@ -665,8 +665,8 @@
 "n": "International Airlines Group",
 "s": "Travel and Leisure",
 "y": "IAG.L",
-"sh": 4320844672.0,
-"shAt": "2026-11-25",
+"sh": 4316735550.0,
+"shAt": "2026-12-02",
 "ys": "Industrials",
 "yn": "International Consolidated Airlines Group S.A.",
 "alts": [
@@ -692,7 +692,7 @@
 "s": "Banks",
 "y": "INVP.L",
 "sh": 626616897.0,
-"shAt": "2026-11-25",
+"shAt": "2026-12-02",
 "ys": "Financial Services",
 "yn": "Investec Group",
 "alts": [
@@ -705,7 +705,7 @@
 "s": "Non-Renewable Energy",
 "y": "ITH.L",
 "sh": 1650599943.0,
-"shAt": "2026-11-25",
+"shAt": "2026-12-02",
 "ys": "Energy",
 "yn": "Ithaca Energy plc",
 "alts": [
@@ -718,7 +718,7 @@
 "s": "Retailers",
 "y": "JD.L",
 "sh": 4666825374.0,
-"shAt": "2026-11-25",
+"shAt": "2026-12-02",
 "ys": "Consumer Cyclical",
 "yn": "JD Sports Fashion Plc",
 "alts": [
@@ -730,8 +730,8 @@
 "n": "Lion Finance Group",
 "s": "Banks",
 "y": "BGEO.L",
-"sh": 42927702.0,
-"shAt": "2026-11-25",
+"sh": 42901979.0,
+"shAt": "2026-12-02",
 "ys": "Financial Services",
 "yn": "Lion Finance Group PLC",
 "alts": [
@@ -743,8 +743,8 @@
 "n": "Kingfisher plc",
 "s": "Retailers",
 "y": "KGF.L",
-"sh": 1608799135.0,
-"shAt": "2026-11-25",
+"sh": 1608534997.0,
+"shAt": "2026-12-02",
 "ys": "Consumer Cyclical",
 "yn": "Kingfisher plc",
 "alts": [
@@ -757,7 +757,7 @@
 "s": "Real Estate Investment Trusts",
 "y": "LAND.L",
 "sh": 828500780.0,
-"shAt": "2026-11-25",
+"shAt": "2026-12-02",
 "ys": "Real Estate",
 "yn": "Land Securities Group Plc",
 "alts": [
@@ -769,8 +769,8 @@
 "n": "Legal & General",
 "s": "Life Insurance",
 "y": "LGEN.L",
-"sh": 5295657658.0,
-"shAt": "2026-11-25",
+"sh": 5283225000.0,
+"shAt": "2026-12-02",
 "ys": "Financial Services",
 "yn": "Legal & General Group Plc",
 "alts": [
@@ -782,8 +782,8 @@
 "n": "Lloyds Banking Group",
 "s": "Banks",
 "y": "LLOY.L",
-"sh": 56742118963.0,
-"shAt": "2026-11-25",
+"sh": 56745513156.0,
+"shAt": "2026-12-02",
 "ys": "Financial Services",
 "yn": "Lloyds Banking Group plc",
 "alts": [
@@ -796,7 +796,7 @@
 "s": "Real Estate Investment Trusts",
 "y": "LMP.L",
 "sh": 2439021877.0,
-"shAt": "2026-11-25",
+"shAt": "2026-12-02",
 "ys": "Real Estate",
 "yn": "LondonMetric Property Plc",
 "alts": [
@@ -808,8 +808,8 @@
 "n": "London Stock Exchange Group",
 "s": "Finance and Credit Services",
 "y": "LSEG.L",
-"sh": 477290525.0,
-"shAt": "2026-11-25",
+"sh": 476899316.0,
+"shAt": "2026-12-02",
 "ys": "Financial Services",
 "yn": "London Stock Exchange Group plc",
 "alts": [
@@ -821,8 +821,8 @@
 "n": "M&G",
 "s": "Investment Banking and Brokerage Services",
 "y": "MNG.L",
-"sh": 2382488792.0,
-"shAt": "2026-11-25",
+"sh": 2386239711.0,
+"shAt": "2026-12-02",
 "ys": "Financial Services",
 "yn": "M&G plc",
 "alts": [
@@ -834,8 +834,8 @@
 "n": "Marks & Spencer",
 "s": "Personal Care, Drug and Grocery Stores",
 "y": "MKS.L",
-"sh": 2069052388.0,
-"shAt": "2026-11-25",
+"sh": 2069106906.0,
+"shAt": "2026-12-02",
 "ys": "Consumer Cyclical",
 "yn": "Marks and Spencer Group plc",
 "alts": [
@@ -848,7 +848,7 @@
 "s": "Aerospace and Defense",
 "y": "MRO.L",
 "sh": 1246097524.0,
-"shAt": "2026-11-25",
+"shAt": "2026-12-02",
 "ys": "Industrials",
 "yn": "Melrose Industries PLC",
 "alts": [
@@ -860,8 +860,8 @@
 "n": "Metlen Energy & Metals",
 "s": "Gas, Water and Multi-utilities",
 "y": "MTLN.L",
-"sh": 142085770.0,
-"shAt": "2026-11-25",
+"sh": 142030770.0,
+"shAt": "2026-12-02",
 "ys": "Utilities",
 "yn": "Metlen Energy & Metals PLC",
 "alts": [
@@ -873,8 +873,8 @@
 "n": "National Grid plc",
 "s": "Gas, Water and Multi-utilities",
 "y": "NG.L",
-"sh": 5026965821.0,
-"shAt": "2026-11-25",
+"sh": 5026982693.0,
+"shAt": "2026-12-02",
 "ys": "Utilities",
 "yn": "National Grid plc",
 "alts": [
@@ -886,8 +886,8 @@
 "n": "NatWest Group",
 "s": "Banks",
 "y": "NWG.L",
-"sh": 7890220338.0,
-"shAt": "2026-11-25",
+"sh": 7890924622.0,
+"shAt": "2026-12-02",
 "ys": "Financial Services",
 "yn": "NatWest Group plc",
 "alts": [
@@ -900,7 +900,7 @@
 "s": "Retailers",
 "y": "NXT.L",
 "sh": 114152051.0,
-"shAt": "2026-11-25",
+"shAt": "2026-12-02",
 "ys": "Consumer Cyclical",
 "yn": "NEXT plc",
 "alts": [
@@ -912,8 +912,8 @@
 "n": "Pearson plc",
 "s": "Media",
 "y": "PSON.L",
-"sh": 601090414.0,
-"shAt": "2026-11-25",
+"sh": 601107026.0,
+"shAt": "2026-12-02",
 "ys": "Communication Services",
 "yn": "Pearson plc",
 "alts": [
@@ -925,8 +925,8 @@
 "n": "Pershing Square Holdings",
 "s": "Closed End Investments",
 "y": "PSH.L",
-"sh": 174262536.0,
-"shAt": "2026-11-25",
+"sh": 174262537.0,
+"shAt": "2026-12-02",
 "ys": "Financial Services",
 "yn": "Pershing Square Holdings, Ltd.",
 "alts": [
@@ -939,7 +939,7 @@
 "s": "Closed End Investments",
 "y": "PCT.L",
 "sh": 1099105220.0,
-"shAt": "2026-11-25",
+"shAt": "2026-12-02",
 "yn": "Polar Capital Technology Ord",
 "alts": [
 "PCT.L"
@@ -950,8 +950,8 @@
 "n": "Prudential plc",
 "s": "Life Insurance",
 "y": "PRU.L",
-"sh": 2436015229.0,
-"shAt": "2026-11-25",
+"sh": 2432774791.0,
+"shAt": "2026-12-02",
 "ys": "Financial Services",
 "yn": "Prudential plc",
 "alts": [
@@ -963,8 +963,8 @@
 "n": "Reckitt",
 "s": "Personal Care, Drug and Grocery Stores",
 "y": "RKT.L",
-"sh": 632874234.0,
-"shAt": "2026-11-25",
+"sh": 632781428.0,
+"shAt": "2026-12-02",
 "ys": "Consumer Defensive",
 "yn": "Reckitt Benckiser Group plc",
 "alts": [
@@ -976,8 +976,8 @@
 "n": "RELX",
 "s": "Software and Computer Services",
 "y": "REL.L",
-"sh": 1733368490.0,
-"shAt": "2026-11-25",
+"sh": 1732874425.0,
+"shAt": "2026-12-02",
 "ys": "Industrials",
 "yn": "RELX PLC",
 "alts": [
@@ -989,8 +989,8 @@
 "n": "Rentokil Initial",
 "s": "Industrial Support Services",
 "y": "RTO.L",
-"sh": 2509797049.0,
-"shAt": "2026-11-25",
+"sh": 2505636945.0,
+"shAt": "2026-12-02",
 "ys": "Industrials",
 "yn": "Rentokil Initial plc",
 "alts": [
@@ -1002,8 +1002,8 @@
 "n": "Rio Tinto",
 "s": "Industrial Metals and Mining",
 "y": "RIO.L",
-"sh": 1254747091.0,
-"shAt": "2026-11-25",
+"sh": 1626497329.0,
+"shAt": "2026-12-02",
 "ys": "Basic Materials",
 "yn": "Rio Tinto Group",
 "alts": [
@@ -1015,8 +1015,8 @@
 "n": "Rolls-Royce Holdings",
 "s": "Aerospace and Defense",
 "y": "RR.L",
-"sh": 8182793350.0,
-"shAt": "2026-11-25",
+"sh": 8170223478.0,
+"shAt": "2026-12-02",
 "ys": "Industrials",
 "yn": "Rolls-Royce Holdings plc",
 "alts": [
@@ -1028,8 +1028,8 @@
 "n": "Sage Group",
 "s": "Software and Computer Services",
 "y": "SGE.L",
-"sh": 900608595.0,
-"shAt": "2026-11-25",
+"sh": 900647961.0,
+"shAt": "2026-12-02",
 "ys": "Technology",
 "yn": "The Sage Group plc",
 "alts": [
@@ -1041,8 +1041,8 @@
 "n": "Sainsbury's",
 "s": "Personal Care, Drug and Grocery Stores",
 "y": "SBRY.L",
-"sh": 2173174466.0,
-"shAt": "2026-11-25",
+"sh": 2169864782.0,
+"shAt": "2026-12-02",
 "ys": "Consumer Defensive",
 "yn": "J Sainsbury plc",
 "alts": [
@@ -1055,7 +1055,7 @@
 "s": "Closed End Investments",
 "y": "SMT.L",
 "sh": 1029666858.0,
-"shAt": "2026-11-25",
+"shAt": "2026-12-02",
 "yn": "Scottish Mortgage Ord",
 "alts": [
 "SMT.L"
@@ -1067,7 +1067,7 @@
 "s": "Real Estate Investment Trusts",
 "y": "SGRO.L",
 "sh": 1353011026.0,
-"shAt": "2026-11-25",
+"shAt": "2026-12-02",
 "ys": "Real Estate",
 "yn": "SEGRO Plc",
 "alts": [
@@ -1079,8 +1079,8 @@
 "n": "Severn Trent",
 "s": "Gas, Water and Multi-utilities",
 "y": "SVT.L",
-"sh": 302101054.0,
-"shAt": "2026-11-25",
+"sh": 302114036.0,
+"shAt": "2026-12-02",
 "ys": "Utilities",
 "yn": "Severn Trent PLC",
 "alts": [
@@ -1092,8 +1092,8 @@
 "n": "Shell plc",
 "s": "Non-Renewable Energy",
 "y": "SHEL.L",
-"sh": 5640925059.0,
-"shAt": "2026-11-25",
+"sh": 5628855504.0,
+"shAt": "2026-12-02",
 "ys": "Energy",
 "yn": "Shell plc",
 "alts": [
@@ -1105,8 +1105,8 @@
 "n": "Smiths Group",
 "s": "General Industrials",
 "y": "SMIN.L",
-"sh": 269095083.0,
-"shAt": "2026-11-25",
+"sh": 267483414.0,
+"shAt": "2026-12-02",
 "ys": "Industrials",
 "yn": "Smiths Group plc",
 "alts": [
@@ -1118,8 +1118,8 @@
 "n": "Smith & Nephew",
 "s": "Medical Equipment and Services",
 "y": "SN.L",
-"sh": 834063891.0,
-"shAt": "2026-11-25",
+"sh": 832279321.0,
+"shAt": "2026-12-02",
 "ys": "Healthcare",
 "yn": "Smith & Nephew plc",
 "alts": [
@@ -1132,7 +1132,7 @@
 "s": "Industrial Engineering",
 "y": "SPX.L",
 "sh": 73795881.0,
-"shAt": "2026-11-25",
+"shAt": "2026-12-02",
 "ys": "Industrials",
 "yn": "Spirax Group plc",
 "alts": [
@@ -1145,7 +1145,7 @@
 "s": "Electricity",
 "y": "SSE.L",
 "sh": 1212871185.0,
-"shAt": "2026-11-25",
+"shAt": "2026-12-02",
 "ys": "Utilities",
 "yn": "SSE plc",
 "alts": [
@@ -1157,8 +1157,8 @@
 "n": "Standard Chartered",
 "s": "Banks",
 "y": "STAN.L",
-"sh": 2158778877.0,
-"shAt": "2026-11-25",
+"sh": 2156106902.0,
+"shAt": "2026-12-02",
 "ys": "Financial Services",
 "yn": "Standard Chartered PLC",
 "alts": [
@@ -1170,8 +1170,8 @@
 "n": "Standard Life",
 "s": "Life Insurance",
 "y": "SDLF.L",
-"sh": 1002283230.0,
-"shAt": "2026-11-25",
+"sh": 1002320693.0,
+"shAt": "2026-12-02",
 "ys": "Financial Services",
 "yn": "Standard Life plc",
 "alts": [
@@ -1183,8 +1183,8 @@
 "n": "St. James's Place",
 "s": "Investment Banking and Brokerage Services",
 "y": "STJ.L",
-"sh": 494563220.0,
-"shAt": "2026-11-25",
+"sh": 494565720.0,
+"shAt": "2026-12-02",
 "ys": "Financial Services",
 "yn": "St. James's Place plc",
 "alts": [
@@ -1196,8 +1196,8 @@
 "n": "Tesco",
 "s": "Personal Care, Drug and Grocery Stores",
 "y": "TSCO.L",
-"sh": 6196283370.0,
-"shAt": "2026-11-25",
+"sh": 6191749226.0,
+"shAt": "2026-12-02",
 "ys": "Consumer Defensive",
 "yn": "Tesco PLC",
 "alts": [
@@ -1210,7 +1210,7 @@
 "s": "Real Estate Investment Trusts",
 "y": "BBOX.L",
 "sh": 2927912135.0,
-"shAt": "2026-11-25",
+"shAt": "2026-12-02",
 "yn": "Tritax Big Box Ord",
 "alts": [
 "BBOX.L"
@@ -1222,7 +1222,7 @@
 "s": "Personal Care, Drug and Grocery Stores",
 "y": "ULVR.L",
 "sh": 2153366959.0,
-"shAt": "2026-11-25",
+"shAt": "2026-12-02",
 "ys": "Consumer Defensive",
 "yn": "Unilever PLC",
 "alts": [
@@ -1235,7 +1235,7 @@
 "s": "Gas, Water and Multi-utilities",
 "y": "UU.L",
 "sh": 742864028.0,
-"shAt": "2026-11-25",
+"shAt": "2026-12-02",
 "ys": "Utilities",
 "yn": "United Utilities Group PLC",
 "alts": [
@@ -1247,8 +1247,8 @@
 "n": "Vodafone Group",
 "s": "Telecommunications Service Providers",
 "y": "VOD.L",
-"sh": 23168639889.0,
-"shAt": "2026-11-25",
+"sh": 23170674812.0,
+"shAt": "2026-12-02",
 "ys": "Communication Services",
 "yn": "Vodafone Group Public Limited Company",
 "alts": [
@@ -1260,8 +1260,8 @@
 "n": "Weir",
 "s": "Industrial Engineering",
 "y": "WEIR.L",
-"sh": 259612052.0,
-"shAt": "2026-11-25",
+"sh": 259612053.0,
+"shAt": "2026-12-02",
 "ys": "Industrials",
 "yn": "Weir PLC",
 "alts": [
@@ -1274,7 +1274,7 @@
 "s": "Travel and Leisure",
 "y": "WTB.L",
 "sh": 167541535.0,
-"shAt": "2026-11-25",
+"shAt": "2026-12-02",
 "ys": "Consumer Cyclical",
 "yn": "Whitbread plc",
 "alts": [
@@ -1286,8 +1286,8 @@
 "n": "WPP",
 "s": "Media",
 "y": "WPP.L",
-"sh": 1078525408.0,
-"shAt": "2026-11-25",
+"sh": 1078528483.0,
+"shAt": "2026-12-02",
 "ys": "Communication Services",
 "yn": "WPP plc",
 "alts": [

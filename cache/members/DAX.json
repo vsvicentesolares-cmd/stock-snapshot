@@ -5,7 +5,7 @@
 "s": "Apparel",
 "y": "ADS.DE",
 "sh": 169062879.0,
-"shAt": "2026-11-25",
+"shAt": "2026-12-02",
 "ys": "Consumer Cyclical",
 "yn": "adidas AG",
 "alts": [
@@ -18,7 +18,7 @@
 "s": "Aerospace & Defence",
 "y": "AIR.PA",
 "sh": 789141199.0,
-"shAt": "2026-11-25",
+"shAt": "2026-12-02",
 "ys": "Industrials",
 "yn": "Airbus SE",
 "alts": [
@@ -31,7 +31,7 @@
 "s": "Financial Services",
 "y": "ALV.DE",
 "sh": 373994237.0,
-"shAt": "2026-11-25",
+"shAt": "2026-12-02",
 "ys": "Financial Services",
 "yn": "Allianz SE",
 "alts": [
@@ -43,8 +43,8 @@
 "n": "BASF",
 "s": "Chemicals",
 "y": "BAS.DE",
-"sh": 860921903.0,
-"shAt": "2026-11-25",
+"sh": 884325217.0,
+"shAt": "2026-12-02",
 "ys": "Basic Materials",
 "yn": "BASF SE",
 "alts": [
@@ -57,7 +57,7 @@
 "s": "Pharmaceuticals",
 "y": "BAYN.DE",
 "sh": 982424082.0,
-"shAt": "2026-11-25",
+"shAt": "2026-12-02",
 "ys": "Healthcare",
 "yn": "Bayer Aktiengesellschaft",
 "alts": [
@@ -69,8 +69,8 @@
 "n": "Beiersdorf",
 "s": "Consumer goods",
 "y": "BEI.DE",
-"sh": 218072613.0,
-"shAt": "2026-11-25",
+"sh": 218523759.0,
+"shAt": "2026-12-02",
 "ys": "Consumer Defensive",
 "yn": "Beiersdorf Aktiengesellschaft",
 "alts": [
@@ -83,7 +83,7 @@
 "s": "Automotive",
 "y": "BMW.DE",
 "sh": 591133711.0,
-"shAt": "2026-11-25",
+"shAt": "2026-12-02",
 "ys": "Consumer Cyclical",
 "yn": "Bayerische Motoren Werke Aktiengesellschaft",
 "alts": [
@@ -96,7 +96,7 @@
 "s": "Distribution",
 "y": "BNR.DE",
 "sh": 144385372.0,
-"shAt": "2026-11-25",
+"shAt": "2026-12-02",
 "ys": "Basic Materials",
 "yn": "Brenntag SE",
 "alts": [
@@ -109,7 +109,7 @@
 "s": "Financial Services",
 "y": "CBK.DE",
 "sh": 1080847095.0,
-"shAt": "2026-11-25",
+"shAt": "2026-12-02",
 "ys": "Financial Services",
 "yn": "Commerzbank AG",
 "alts": [
@@ -122,7 +122,7 @@
 "s": "Automotive",
 "y": "CON.DE",
 "sh": 200005983.0,
-"shAt": "2026-11-25",
+"shAt": "2026-12-02",
 "ys": "Consumer Cyclical",
 "yn": "Continental Aktiengesellschaft",
 "alts": [
@@ -135,7 +135,7 @@
 "s": "Automotive",
 "y": "DTG.DE",
 "sh": 757334352.0,
-"shAt": "2026-11-25",
+"shAt": "2026-12-02",
 "ys": "Industrials",
 "yn": "Daimler Truck Holding AG",
 "alts": [
@@ -148,7 +148,7 @@
 "s": "Financial Services",
 "y": "DBK.DE",
 "sh": 1854100000.0,
-"shAt": "2026-11-25",
+"shAt": "2026-12-02",
 "ys": "Financial Services",
 "yn": "Deutsche Bank Aktiengesellschaft",
 "alts": [
@@ -161,7 +161,7 @@
 "s": "Financial Services",
 "y": "DB1.DE",
 "sh": 178187660.0,
-"shAt": "2026-11-25",
+"shAt": "2026-12-02",
 "ys": "Financial Services",
 "yn": "Deutsche Börse AG",
 "alts": [
@@ -173,8 +173,8 @@
 "n": "Deutsche Post",
 "s": "Logistics",
 "y": "DHL.DE",
-"sh": 1110000000.0,
-"shAt": "2026-11-25",
+"sh": 1119243239.0,
+"shAt": "2026-12-02",
 "ys": "Industrials",
 "yn": "DHL AG",
 "alts": [
@@ -187,7 +187,7 @@
 "s": "Telecommunication",
 "y": "DTE.DE",
 "sh": 4782610264.0,
-"shAt": "2026-11-25",
+"shAt": "2026-12-02",
 "ys": "Communication Services",
 "yn": "Deutsche Telekom AG",
 "alts": [
@@ -199,8 +199,8 @@
 "n": "E.ON",
 "s": "Utilities",
 "y": "EOAN.DE",
-"sh": 2613077958.0,
-"shAt": "2026-11-25",
+"sh": 2614284446.0,
+"shAt": "2026-12-02",
 "ys": "Utilities",
 "yn": "E.ON SE",
 "alts": [
@@ -213,7 +213,7 @@
 "s": "Healthcare",
 "y": "FRE.DE",
 "sh": 563237277.0,
-"shAt": "2026-11-25",
+"shAt": "2026-12-02",
 "ys": "Healthcare",
 "yn": "Fresenius SE & Co. KGaA",
 "alts": [
@@ -226,7 +226,7 @@
 "s": "Healthcare",
 "y": "FME.DE",
 "sh": 259509365.0,
-"shAt": "2026-11-25",
+"shAt": "2026-12-02",
 "ys": "Healthcare",
 "yn": "Fresenius Medical Care AG",
 "alts": [
@@ -239,7 +239,7 @@
 "s": "Mechanical Engineering",
 "y": "G1A.DE",
 "sh": 162712763.0,
-"shAt": "2026-11-25",
+"shAt": "2026-12-02",
 "ys": "Industrials",
 "yn": "GEA Group Aktiengesellschaft",
 "alts": [
@@ -252,7 +252,7 @@
 "s": "Insurance",
 "y": "HNR1.DE",
 "sh": 120597134.0,
-"shAt": "2026-11-25",
+"shAt": "2026-12-02",
 "ys": "Financial Services",
 "yn": "Hannover Rück SE",
 "alts": [
@@ -265,7 +265,7 @@
 "s": "Construction Materials",
 "y": "HEI.DE",
 "sh": 175801909.0,
-"shAt": "2026-11-25",
+"shAt": "2026-12-02",
 "ys": "Basic Materials",
 "yn": "Heidelberg Materials AG",
 "alts": [
@@ -278,7 +278,7 @@
 "s": "Consumer Goods",
 "y": "HEN3.DE",
 "sh": 404850922.0,
-"shAt": "2026-11-25",
+"shAt": "2026-12-02",
 "ys": "Consumer Defensive",
 "yn": "Henkel AG & Co. KGaA",
 "alts": [
@@ -291,7 +291,7 @@
 "s": "Technology",
 "y": "IFX.DE",
 "sh": 1300655393.0,
-"shAt": "2026-11-25",
+"shAt": "2026-12-02",
 "ys": "Technology",
 "yn": "Infineon Technologies AG",
 "alts": [
@@ -304,7 +304,7 @@
 "s": "Automotive",
 "y": "MBG.DE",
 "sh": 949232324.0,
-"shAt": "2026-11-25",
+"shAt": "2026-12-02",
 "ys": "Consumer Cyclical",
 "yn": "Mercedes-Benz Group AG",
 "alts": [
@@ -317,7 +317,7 @@
 "s": "Pharmaceuticals",
 "y": "MRK.DE",
 "sh": 434777878.0,
-"shAt": "2026-11-25",
+"shAt": "2026-12-02",
 "ys": "Healthcare",
 "yn": "Merck KGaA",
 "alts": [
@@ -330,7 +330,7 @@
 "s": "Aerospace & Defence",
 "y": "MTX.DE",
 "sh": 53870614.0,
-"shAt": "2026-11-25",
+"shAt": "2026-12-02",
 "ys": "Industrials",
 "yn": "MTU Aero Engines AG",
 "alts": [
@@ -343,7 +343,7 @@
 "s": "Financial Services",
 "y": "MUV2.DE",
 "sh": 125814467.0,
-"shAt": "2026-11-25",
+"shAt": "2026-12-02",
 "ys": "Financial Services",
 "yn": "Münchener Rückversicherungs-Gesellschaft Aktiengesellschaft in München",
 "alts": [
@@ -356,7 +356,7 @@
 "s": "Automotive",
 "y": "PAH3.DE",
 "sh": 306250000.0,
-"shAt": "2026-11-25",
+"shAt": "2026-12-02",
 "ys": "Consumer Cyclical",
 "yn": "Porsche Automobil Holding SE",
 "alts": [
@@ -369,7 +369,7 @@
 "s": "Biotech",
 "y": "QIA.DE",
 "sh": 206496521.0,
-"shAt": "2026-11-25",
+"shAt": "2026-12-02",
 "ys": "Healthcare",
 "yn": "Qiagen N.V.",
 "alts": [
@@ -382,7 +382,7 @@
 "s": "Aerospace & Defence",
 "y": "RHM.DE",
 "sh": 46668063.0,
-"shAt": "2026-11-25",
+"shAt": "2026-12-02",
 "ys": "Industrials",
 "yn": "Rheinmetall AG",
 "alts": [
@@ -395,7 +395,7 @@
 "s": "Utilities",
 "y": "RWE.DE",
 "sh": 779985169.0,
-"shAt": "2026-11-25",
+"shAt": "2026-12-02",
 "ys": "Utilities",
 "yn": "RWE Aktiengesellschaft",
 "alts": [
@@ -408,7 +408,7 @@
 "s": "Technology",
 "y": "SAP.DE",
 "sh": 1154204232.0,
-"shAt": "2026-11-25",
+"shAt": "2026-12-02",
 "ys": "Technology",
 "yn": "SAP SE",
 "alts": [
@@ -421,7 +421,7 @@
 "s": "E-Commerce",
 "y": "G24.DE",
 "sh": 69640229.0,
-"shAt": "2026-11-25",
+"shAt": "2026-12-02",
 "ys": "Communication Services",
 "yn": "Scout24 SE",
 "alts": [
@@ -434,7 +434,7 @@
 "s": "Industrials",
 "y": "SIE.DE",
 "sh": 764214809.0,
-"shAt": "2026-11-25",
+"shAt": "2026-12-02",
 "ys": "Industrials",
 "yn": "Siemens Aktiengesellschaft",
 "alts": [
@@ -447,7 +447,7 @@
 "s": "Energy technology",
 "y": "ENR.DE",
 "sh": 850848567.0,
-"shAt": "2026-11-25",
+"shAt": "2026-12-02",
 "ys": "Industrials",
 "yn": "Siemens Energy AG",
 "alts": [
@@ -459,8 +459,8 @@
 "n": "Siemens Healthineers",
 "s": "Medical Equipment",
 "y": "SHL.DE",
-"sh": 1119198976.0,
-"shAt": "2026-11-25",
+"sh": 1116738927.0,
+"shAt": "2026-12-02",
 "ys": "Healthcare",
 "yn": "Siemens Healthineers AG",
 "alts": [
@@ -473,7 +473,7 @@
 "s": "Chemicals",
 "y": "SY1.DE",
 "sh": 137180179.0,
-"shAt": "2026-11-25",
+"shAt": "2026-12-02",
 "ys": "Basic Materials",
 "yn": "Symrise AG",
 "alts": [
@@ -486,7 +486,7 @@
 "s": "Automotive",
 "y": "VOW3.DE",
 "sh": 501295263.0,
-"shAt": "2026-11-25",
+"shAt": "2026-12-02",
 "ys": "Consumer Cyclical",
 "yn": "Volkswagen AG",
 "alts": [
@@ -499,7 +499,7 @@
 "s": "Real Estate",
 "y": "VNA.DE",
 "sh": 848458878.0,
-"shAt": "2026-11-25",
+"shAt": "2026-12-02",
 "ys": "Real Estate",
 "yn": "Vonovia SE",
 "alts": [
@@ -512,7 +512,7 @@
 "s": "E-Commerce",
 "y": "ZAL.DE",
 "sh": 244223114.0,
-"shAt": "2026-11-25",
+"shAt": "2026-12-02",
 "ys": "Consumer Cyclical",
 "yn": "Zalando SE",
 "alts": [

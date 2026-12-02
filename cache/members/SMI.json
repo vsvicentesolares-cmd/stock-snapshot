@@ -5,7 +5,7 @@
 "s": "Health care",
 "y": "NOVN.SW",
 "sh": 1888623572.0,
-"shAt": "2026-11-25",
+"shAt": "2026-12-02",
 "ys": "Healthcare",
 "yn": "Novartis AG",
 "alts": [
@@ -18,7 +18,7 @@
 "s": "Health care",
 "y": "ROP.SW",
 "sh": 796765913.0,
-"shAt": "2026-11-25",
+"shAt": "2026-12-02",
 "ys": "Healthcare",
 "yn": "Roche Holding AG",
 "alts": [
@@ -31,7 +31,7 @@
 "s": "Retail staples",
 "y": "NESN.SW",
 "sh": 2572220000.0,
-"shAt": "2026-11-25",
+"shAt": "2026-12-02",
 "ys": "Consumer Defensive",
 "yn": "Nestlé S.A.",
 "alts": [
@@ -43,8 +43,8 @@
 "n": "ABB Ltd",
 "s": "Industrials",
 "y": "ABBN.SW",
-"sh": 1804437894.0,
-"shAt": "2026-11-25",
+"sh": 1803871294.0,
+"shAt": "2026-12-02",
 "ys": "Industrials",
 "yn": "ABB Ltd",
 "alts": [
@@ -57,7 +57,7 @@
 "s": "Financials",
 "y": "UBSG.SW",
 "sh": 3030255878.0,
-"shAt": "2026-11-25",
+"shAt": "2026-12-02",
 "ys": "Financial Services",
 "yn": "UBS Group AG",
 "alts": [
@@ -70,7 +70,7 @@
 "s": "Retail discretionary",
 "y": "CFR.SW",
 "sh": 587940297.0,
-"shAt": "2026-11-25",
+"shAt": "2026-12-02",
 "ys": "Consumer Cyclical",
 "yn": "Compagnie Financière Richemont SA",
 "alts": [
@@ -83,7 +83,7 @@
 "s": "Financials",
 "y": "ZURN.SW",
 "sh": 149369269.0,
-"shAt": "2026-11-25",
+"shAt": "2026-12-02",
 "ys": "Financial Services",
 "yn": "Zurich Insurance Group AG",
 "alts": [
@@ -96,7 +96,7 @@
 "s": "Materials",
 "y": "HOLN.SW",
 "sh": 553125111.0,
-"shAt": "2026-11-25",
+"shAt": "2026-12-02",
 "ys": "Basic Materials",
 "yn": "Holcim AG",
 "alts": [
@@ -109,7 +109,7 @@
 "s": "Financials",
 "y": "SREN.SW",
 "sh": 294919585.0,
-"shAt": "2026-11-25",
+"shAt": "2026-12-02",
 "ys": "Financial Services",
 "yn": "Swiss Re AG",
 "alts": [
@@ -122,7 +122,7 @@
 "s": "Healthcare",
 "y": "LONN.SW",
 "sh": 69844229.0,
-"shAt": "2026-11-25",
+"shAt": "2026-12-02",
 "ys": "Healthcare",
 "yn": "Lonza Group AG",
 "alts": [
@@ -135,7 +135,7 @@
 "s": "Healthcare",
 "y": "SDZ.SW",
 "sh": 432692617.0,
-"shAt": "2026-11-25",
+"shAt": "2026-12-02",
 "ys": "Healthcare",
 "yn": "Sandoz Group AG",
 "alts": [
@@ -148,7 +148,7 @@
 "s": "Materials",
 "y": "GIVN.SW",
 "sh": 9231317.0,
-"shAt": "2026-11-25",
+"shAt": "2026-12-02",
 "ys": "Basic Materials",
 "yn": "Givaudan SA",
 "alts": [
@@ -161,7 +161,7 @@
 "s": "Health care",
 "y": "ALC.SW",
 "sh": 480400000.0,
-"shAt": "2026-11-25",
+"shAt": "2026-12-02",
 "ys": "Healthcare",
 "yn": "Alcon Inc.",
 "alts": [
@@ -174,7 +174,7 @@
 "s": "Materials",
 "y": "SIKA.SW",
 "sh": 160439241.0,
-"shAt": "2026-11-25",
+"shAt": "2026-12-02",
 "ys": "Basic Materials",
 "yn": "Sika AG",
 "alts": [
@@ -187,7 +187,7 @@
 "s": "Materials",
 "y": "AMRZ.SW",
 "sh": 532391396.0,
-"shAt": "2026-11-25",
+"shAt": "2026-12-02",
 "ys": "Basic Materials",
 "yn": "Amrize AG",
 "alts": [
@@ -200,7 +200,7 @@
 "s": "Financials",
 "y": "SLHN.SW",
 "sh": 27945498.0,
-"shAt": "2026-11-25",
+"shAt": "2026-12-02",
 "ys": "Financial Services",
 "yn": "Swiss Life Holding AG",
 "alts": [
@@ -213,7 +213,7 @@
 "s": "Healthcare",
 "y": "GALD.SW",
 "sh": 233188937.0,
-"shAt": "2026-11-25",
+"shAt": "2026-12-02",
 "ys": "Healthcare",
 "yn": "Galderma Group AG",
 "alts": [
@@ -226,7 +226,7 @@
 "s": "Industrials",
 "y": "GEBN.SW",
 "sh": 32358401.0,
-"shAt": "2026-11-25",
+"shAt": "2026-12-02",
 "ys": "Industrials",
 "yn": "Geberit AG",
 "alts": [
@@ -239,7 +239,7 @@
 "s": "Financials",
 "y": "PGHN.SW",
 "sh": 25759865.0,
-"shAt": "2026-11-25",
+"shAt": "2026-12-02",
 "ys": "Financial Services",
 "yn": "Partners Group Holding AG",
 "alts": [
@@ -252,7 +252,7 @@
 "s": "Information technology",
 "y": "LOGN.SW",
 "sh": 141818544.0,
-"shAt": "2026-11-25",
+"shAt": "2026-12-02",
 "ys": "Technology",
 "yn": "Logitech International S.A.",
 "alts": [
