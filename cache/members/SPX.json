@@ -91,19 +91,6 @@
 ]
 },
 {
-"t": "AES",
-"n": "AES Corporation",
-"s": "Utilities",
-"y": "AES",
-"sh": 713564658.0,
-"shAt": "2026-12-02",
-"ys": "Utilities",
-"yn": "The AES Corporation",
-"alts": [
-"AES"
-]
-},
-{
 "t": "AFL",
 "n": "Aflac",
 "s": "Financials",
@@ -803,19 +790,6 @@
 "yn": "Best Buy Co., Inc.",
 "alts": [
 "BBY"
-]
-},
-{
-"t": "TECH",
-"n": "Bio-Techne",
-"s": "Health Care",
-"y": "TECH",
-"sh": 157090727.0,
-"shAt": "2026-12-02",
-"ys": "Healthcare",
-"yn": "Bio-Techne Corporation",
-"alts": [
-"TECH"
 ]
 },
 {
@@ -5121,6 +5095,19 @@
 ]
 },
 {
+"t": "RKT",
+"n": "Rocket Companies",
+"s": "Financials",
+"y": "RKT",
+"sh": 2837896565.0,
+"shAt": "2026-12-08",
+"ys": "Financial Services",
+"yn": "Rocket Companies, Inc.",
+"alts": [
+"RKT"
+]
+},
+{
 "t": "ROK",
 "n": "Rockwell Automation",
 "s": "Industrials",
@@ -5300,6 +5287,19 @@
 "yn": "ServiceNow, Inc.",
 "alts": [
 "NOW"
+]
+},
+{
+"t": "SN",
+"n": "SharkNinja",
+"s": "Consumer Discretionary",
+"y": "SN",
+"sh": 140911501.0,
+"shAt": "2026-12-08",
+"ys": "Consumer Cyclical",
+"yn": "SharkNinja, Inc.",
+"alts": [
+"SN"
 ]
 },
 {
