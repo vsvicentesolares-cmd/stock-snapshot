@@ -5,7 +5,7 @@
 "s": "Consumer Services",
 "y": "AC.PA",
 "sh": 226932177.0,
-"shAt": "2026-12-02",
+"shAt": "2026-12-09",
 "ys": "Consumer Cyclical",
 "yn": "Accor SA",
 "alts": [
@@ -18,7 +18,7 @@
 "s": "Basic Materials",
 "y": "AI.PA",
 "sh": 636065923.0,
-"shAt": "2026-12-02",
+"shAt": "2026-12-09",
 "ys": "Basic Materials",
 "yn": "L'Air Liquide S.A.",
 "alts": [
@@ -31,7 +31,7 @@
 "s": "Industrials",
 "y": "AIR.PA",
 "sh": 789141199.0,
-"shAt": "2026-12-02",
+"shAt": "2026-12-09",
 "ys": "Industrials",
 "yn": "Airbus SE",
 "alts": [
@@ -44,7 +44,7 @@
 "s": "Basic Materials",
 "y": "MT.AS",
 "sh": 751935008.0,
-"shAt": "2026-12-02",
+"shAt": "2026-12-09",
 "ys": "Basic Materials",
 "yn": "ArcelorMittal S.A.",
 "alts": [
@@ -56,8 +56,8 @@
 "n": "Axa",
 "s": "Financial Services",
 "y": "CS.PA",
-"sh": 2023296997.0,
-"shAt": "2026-12-02",
+"sh": 2091141537.0,
+"shAt": "2026-12-09",
 "ys": "Financial Services",
 "yn": "AXA SA",
 "alts": [
@@ -70,7 +70,7 @@
 "s": "Financial Services",
 "y": "BNP.PA",
 "sh": 1096000000.0,
-"shAt": "2026-12-02",
+"shAt": "2026-12-09",
 "ys": "Financial Services",
 "yn": "BNP Paribas SA",
 "alts": [
@@ -83,7 +83,7 @@
 "s": "Industrials",
 "y": "EN.PA",
 "sh": 385371276.0,
-"shAt": "2026-12-02",
+"shAt": "2026-12-09",
 "ys": "Industrials",
 "yn": "Bouygues SA",
 "alts": [
@@ -96,7 +96,7 @@
 "s": "Industrials",
 "y": "BVI.PA",
 "sh": 442126512.0,
-"shAt": "2026-12-02",
+"shAt": "2026-12-09",
 "ys": "Industrials",
 "yn": "Bureau Veritas SA",
 "alts": [
@@ -109,7 +109,7 @@
 "s": "Technology",
 "y": "CAP.PA",
 "sh": 163302200.0,
-"shAt": "2026-12-02",
+"shAt": "2026-12-09",
 "ys": "Technology",
 "yn": "Capgemini SE",
 "alts": [
@@ -122,7 +122,7 @@
 "s": "Consumer Defensive",
 "y": "CA.PA",
 "sh": 707313254.0,
-"shAt": "2026-12-02",
+"shAt": "2026-12-09",
 "ys": "Consumer Defensive",
 "yn": "Carrefour SA",
 "alts": [
@@ -135,7 +135,7 @@
 "s": "Financial Services",
 "y": "ACA.PA",
 "sh": 3024345732.0,
-"shAt": "2026-12-02",
+"shAt": "2026-12-09",
 "ys": "Financial Services",
 "yn": "Crédit Agricole S.A.",
 "alts": [
@@ -148,7 +148,7 @@
 "s": "Consumer Defensive",
 "y": "BN.PA",
 "sh": 644095494.0,
-"shAt": "2026-12-02",
+"shAt": "2026-12-09",
 "ys": "Consumer Defensive",
 "yn": "Danone S.A.",
 "alts": [
@@ -161,7 +161,7 @@
 "s": "Technology",
 "y": "DSY.PA",
 "sh": 1314247393.0,
-"shAt": "2026-12-02",
+"shAt": "2026-12-09",
 "ys": "Technology",
 "yn": "Dassault Systèmes SE",
 "alts": [
@@ -174,7 +174,7 @@
 "s": "Industrials",
 "y": "FGR.PA",
 "sh": 98000000.0,
-"shAt": "2026-12-02",
+"shAt": "2026-12-09",
 "ys": "Industrials",
 "yn": "Eiffage SA",
 "alts": [
@@ -187,7 +187,7 @@
 "s": "Utilities",
 "y": "ENGI.PA",
 "sh": 2540607984.0,
-"shAt": "2026-12-02",
+"shAt": "2026-12-09",
 "ys": "Utilities",
 "yn": "Engie SA",
 "alts": [
@@ -200,7 +200,7 @@
 "s": "Healthcare",
 "y": "EL.PA",
 "sh": 458376127.0,
-"shAt": "2026-12-02",
+"shAt": "2026-12-09",
 "ys": "Healthcare",
 "yn": "EssilorLuxottica Société anonyme",
 "alts": [
@@ -213,7 +213,7 @@
 "s": "Healthcare",
 "y": "ERF.PA",
 "sh": 171002223.0,
-"shAt": "2026-12-02",
+"shAt": "2026-12-09",
 "ys": "Healthcare",
 "yn": "Eurofins Scientific SE",
 "alts": [
@@ -226,7 +226,7 @@
 "s": "Financial Services",
 "y": "ENX.PA",
 "sh": 99740109.0,
-"shAt": "2026-12-02",
+"shAt": "2026-12-09",
 "ys": "Financial Services",
 "yn": "Euronext N.V.",
 "alts": [
@@ -239,7 +239,7 @@
 "s": "Consumer Cyclical",
 "y": "RMS.PA",
 "sh": 104602982.0,
-"shAt": "2026-12-02",
+"shAt": "2026-12-09",
 "ys": "Consumer Cyclical",
 "yn": "Hermès International Société en commandite par actions",
 "alts": [
@@ -252,7 +252,7 @@
 "s": "Consumer Cyclical",
 "y": "KER.PA",
 "sh": 122648328.0,
-"shAt": "2026-12-02",
+"shAt": "2026-12-09",
 "ys": "Consumer Cyclical",
 "yn": "Kering SA",
 "alts": [
@@ -265,7 +265,7 @@
 "s": "Consumer Defensive",
 "y": "OR.PA",
 "sh": 533314966.0,
-"shAt": "2026-12-02",
+"shAt": "2026-12-09",
 "ys": "Consumer Defensive",
 "yn": "L'Oréal S.A.",
 "alts": [
@@ -278,7 +278,7 @@
 "s": "Industrials",
 "y": "LR.PA",
 "sh": 262096701.0,
-"shAt": "2026-12-02",
+"shAt": "2026-12-09",
 "ys": "Industrials",
 "yn": "Legrand SA",
 "alts": [
@@ -291,7 +291,7 @@
 "s": "Consumer Cyclical",
 "y": "MC.PA",
 "sh": 490630174.0,
-"shAt": "2026-12-02",
+"shAt": "2026-12-09",
 "ys": "Consumer Cyclical",
 "yn": "LVMH Moët Hennessy - Louis Vuitton, Société Européenne",
 "alts": [
@@ -304,7 +304,7 @@
 "s": "Industrials",
 "y": "ML.PA",
 "sh": 713302016.0,
-"shAt": "2026-12-08",
+"shAt": "2026-12-09",
 "yn": "Compagnie Générale des Établissements Michelin Société en commandite par actions",
 "alts": [
 "ML.PA"
@@ -316,7 +316,7 @@
 "s": "Communication Services",
 "y": "ORA.PA",
 "sh": 2651421454.0,
-"shAt": "2026-12-02",
+"shAt": "2026-12-09",
 "ys": "Communication Services",
 "yn": "Orange S.A.",
 "alts": [
@@ -329,7 +329,7 @@
 "s": "Consumer Defensive",
 "y": "RI.PA",
 "sh": 251818962.0,
-"shAt": "2026-12-02",
+"shAt": "2026-12-09",
 "ys": "Consumer Defensive",
 "yn": "Pernod Ricard SA",
 "alts": [
@@ -342,7 +342,7 @@
 "s": "Communication Services",
 "y": "PUB.PA",
 "sh": 249721079.0,
-"shAt": "2026-12-02",
+"shAt": "2026-12-09",
 "ys": "Communication Services",
 "yn": "Publicis Groupe S.A.",
 "alts": [
@@ -355,7 +355,7 @@
 "s": "Consumer Cyclical",
 "y": "RNO.PA",
 "sh": 289373409.0,
-"shAt": "2026-12-02",
+"shAt": "2026-12-09",
 "ys": "Consumer Cyclical",
 "yn": "Renault SA",
 "alts": [
@@ -368,7 +368,7 @@
 "s": "Industrials",
 "y": "SAF.PA",
 "sh": 413155288.0,
-"shAt": "2026-12-02",
+"shAt": "2026-12-09",
 "ys": "Industrials",
 "yn": "Safran SA",
 "alts": [
@@ -381,7 +381,7 @@
 "s": "Industrials",
 "y": "SGO.PA",
 "sh": 487220483.0,
-"shAt": "2026-12-02",
+"shAt": "2026-12-09",
 "ys": "Industrials",
 "yn": "Compagnie de Saint-Gobain S.A.",
 "alts": [
@@ -394,7 +394,7 @@
 "s": "Healthcare",
 "y": "SAN.PA",
 "sh": 1200606331.0,
-"shAt": "2026-12-02",
+"shAt": "2026-12-09",
 "ys": "Healthcare",
 "yn": "Sanofi",
 "alts": [
@@ -407,7 +407,7 @@
 "s": "Industrials",
 "y": "SU.PA",
 "sh": 587633141.0,
-"shAt": "2026-12-02",
+"shAt": "2026-12-09",
 "ys": "Industrials",
 "yn": "Schneider Electric S.E.",
 "alts": [
@@ -420,7 +420,7 @@
 "s": "Financial Services",
 "y": "GLE.PA",
 "sh": 716670000.0,
-"shAt": "2026-12-02",
+"shAt": "2026-12-09",
 "ys": "Financial Services",
 "yn": "Société Générale Société anonyme",
 "alts": [
@@ -433,7 +433,7 @@
 "s": "Consumer Cyclical",
 "y": "STLAP.PA",
 "sh": 2904596446.0,
-"shAt": "2026-12-02",
+"shAt": "2026-12-09",
 "ys": "Consumer Cyclical",
 "yn": "Stellantis N.V.",
 "alts": [
@@ -446,7 +446,7 @@
 "s": "Technology",
 "y": "STMPA.PA",
 "sh": 892125494.0,
-"shAt": "2026-12-02",
+"shAt": "2026-12-09",
 "ys": "Technology",
 "yn": "STMicroelectronics N.V.",
 "alts": [
@@ -459,7 +459,7 @@
 "s": "Industrials",
 "y": "HO.PA",
 "sh": 205546233.0,
-"shAt": "2026-12-02",
+"shAt": "2026-12-09",
 "ys": "Industrials",
 "yn": "Thales S.A.",
 "alts": [
@@ -471,8 +471,8 @@
 "n": "TotalEnergies",
 "s": "Energy",
 "y": "TTE.PA",
-"sh": 2188096128.0,
-"shAt": "2026-12-02",
+"sh": 2185705303.0,
+"shAt": "2026-12-09",
 "ys": "Energy",
 "yn": "TotalEnergies SE",
 "alts": [
@@ -485,7 +485,7 @@
 "s": "Real Estate",
 "y": "URW.PA",
 "sh": 144549701.0,
-"shAt": "2026-12-02",
+"shAt": "2026-12-09",
 "ys": "Real Estate",
 "yn": "Unibail-Rodamco-Westfield SE",
 "alts": [
@@ -498,7 +498,7 @@
 "s": "Industrials",
 "y": "VIE.PA",
 "sh": 731998150.0,
-"shAt": "2026-12-02",
+"shAt": "2026-12-09",
 "ys": "Industrials",
 "yn": "Veolia Environnement SA",
 "alts": [
@@ -511,7 +511,7 @@
 "s": "Industrials",
 "y": "DG.PA",
 "sh": 550097470.0,
-"shAt": "2026-12-02",
+"shAt": "2026-12-09",
 "ys": "Industrials",
 "yn": "Vinci SA",
 "alts": [
