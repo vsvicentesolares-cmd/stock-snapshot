@@ -1,14 +1,14 @@
 {
- "generatedAt": "2026-12-10T10:46Z",
+ "generatedAt": "2026-12-10T14:37Z",
  "countries": [
   {
    "code": "US",
    "name": "United States",
    "index": "S&P 500",
    "file": "US.json",
-   "asOf": "2026-12-09",
+   "asOf": "2026-12-10",
    "n": 503,
-   "priced": 503
+   "priced": 501
   },
   {
    "code": "ES",
@@ -42,7 +42,7 @@
    "name": "Brazil",
    "index": "Ibovespa",
    "file": "BR.json",
-   "asOf": "2026-12-09",
+   "asOf": "2026-12-10",
    "n": 76,
    "priced": 76
   },
