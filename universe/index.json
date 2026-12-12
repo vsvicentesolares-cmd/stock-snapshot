@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-11T15:24Z",
+ "generatedAt": "2026-12-12T11:58Z",
  "countries": [
   {
    "code": "US",
@@ -87,7 +87,7 @@
    "name": "Japan",
    "index": "Nikkei 225",
    "file": "JP.json",
-   "asOf": "2026-12-10",
+   "asOf": "2026-12-11",
    "n": 224,
    "priced": 224
   },
