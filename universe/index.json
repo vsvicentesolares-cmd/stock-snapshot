@@ -1,14 +1,14 @@
 {
- "generatedAt": "2026-12-16T11:49Z",
+ "generatedAt": "2026-12-17T02:47Z",
  "countries": [
   {
    "code": "US",
    "name": "United States",
    "index": "S&P 500",
    "file": "US.json",
-   "asOf": "2026-12-14",
+   "asOf": "2026-12-16",
    "n": 503,
-   "priced": 502
+   "priced": 503
   },
   {
    "code": "ES",
@@ -17,7 +17,7 @@
    "file": "ES.json",
    "asOf": "2026-12-16",
    "n": 35,
-   "priced": 35
+   "priced": 10
   },
   {
    "code": "UK",
@@ -26,14 +26,14 @@
    "file": "UK.json",
    "asOf": "2026-12-16",
    "n": 100,
-   "priced": 100
+   "priced": 0
   },
   {
    "code": "MX",
    "name": "Mexico",
    "index": "S&P/BMV IPC",
    "file": "MX.json",
-   "asOf": "2026-12-15",
+   "asOf": "2026-12-16",
    "n": 35,
    "priced": 35
   },
@@ -42,7 +42,7 @@
    "name": "Brazil",
    "index": "Ibovespa",
    "file": "BR.json",
-   "asOf": "2026-12-15",
+   "asOf": "2026-12-16",
    "n": 76,
    "priced": 76
   },
@@ -53,7 +53,7 @@
    "file": "DE.json",
    "asOf": "2026-12-16",
    "n": 40,
-   "priced": 40
+   "priced": 0
   },
   {
    "code": "FR",
@@ -62,7 +62,7 @@
    "file": "FR.json",
    "asOf": "2026-12-16",
    "n": 40,
-   "priced": 40
+   "priced": 0
   },
   {
    "code": "NL",
@@ -71,7 +71,7 @@
    "file": "NL.json",
    "asOf": "2026-12-16",
    "n": 25,
-   "priced": 25
+   "priced": 0
   },
   {
    "code": "CH",
@@ -80,14 +80,14 @@
    "file": "CH.json",
    "asOf": "2026-12-16",
    "n": 20,
-   "priced": 20
+   "priced": 11
   },
   {
    "code": "JP",
    "name": "Japan",
    "index": "Nikkei 225",
    "file": "JP.json",
-   "asOf": "2026-12-16",
+   "asOf": "2026-12-17",
    "n": 224,
    "priced": 224
   },
@@ -96,7 +96,7 @@
    "name": "Hong Kong",
    "index": "Hang Seng",
    "file": "HK.json",
-   "asOf": "2026-12-16",
+   "asOf": "2026-12-17",
    "n": 85,
    "priced": 85
   }
