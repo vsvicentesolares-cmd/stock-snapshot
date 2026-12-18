@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-18T01:47Z",
+ "generatedAt": "2026-12-18T05:40Z",
  "countries": [
   {
    "code": "US",
@@ -8,25 +8,25 @@
    "file": "US.json",
    "asOf": "2026-12-17",
    "n": 503,
-   "priced": 0
+   "priced": 432
   },
   {
    "code": "ES",
    "name": "Spain",
    "index": "IBEX 35",
    "file": "ES.json",
-   "asOf": "2026-12-16",
+   "asOf": "2026-12-17",
    "n": 35,
-   "priced": 35
+   "priced": 0
   },
   {
    "code": "UK",
    "name": "United Kingdom",
    "index": "FTSE 100",
    "file": "UK.json",
-   "asOf": "2026-12-16",
+   "asOf": "2026-12-17",
    "n": 100,
-   "priced": 100
+   "priced": 0
   },
   {
    "code": "MX",
@@ -44,43 +44,43 @@
    "file": "BR.json",
    "asOf": "2026-12-17",
    "n": 76,
-   "priced": 76
+   "priced": 0
   },
   {
    "code": "DE",
    "name": "Germany",
    "index": "DAX 40",
    "file": "DE.json",
-   "asOf": "2026-12-16",
+   "asOf": "2026-12-17",
    "n": 40,
-   "priced": 40
+   "priced": 0
   },
   {
    "code": "FR",
    "name": "France",
    "index": "CAC 40",
    "file": "FR.json",
-   "asOf": "2026-12-16",
+   "asOf": "2026-12-17",
    "n": 40,
-   "priced": 40
+   "priced": 0
   },
   {
    "code": "NL",
    "name": "Netherlands",
    "index": "AEX",
    "file": "NL.json",
-   "asOf": "2026-12-16",
+   "asOf": "2026-12-17",
    "n": 25,
-   "priced": 25
+   "priced": 0
   },
   {
    "code": "CH",
    "name": "Switzerland",
    "index": "SMI",
    "file": "CH.json",
-   "asOf": "2026-12-16",
+   "asOf": "2026-12-17",
    "n": 20,
-   "priced": 20
+   "priced": 10
   },
   {
    "code": "JP",
