@@ -169,19 +169,6 @@
 ]
 },
 {
-"t": "ARE",
-"n": "Alexandria Real Estate Equities",
-"s": "Real Estate",
-"y": "ARE",
-"sh": 174160645.0,
-"shAt": "2026-12-23",
-"ys": "Real Estate",
-"yn": "Alexandria Real Estate Equities, Inc.",
-"alts": [
-"ARE"
-]
-},
-{
 "t": "ALGN",
 "n": "Align Technology",
 "s": "Health Care",
@@ -1258,6 +1245,19 @@
 "yn": "Charter Communications, Inc.",
 "alts": [
 "CHTR"
+]
+},
+{
+"t": "LNG",
+"n": "Cheniere Energy",
+"s": "Energy",
+"y": "LNG",
+"sh": 204203914.0,
+"shAt": "2026-12-23",
+"ys": "Energy",
+"yn": "Cheniere Energy, Inc.",
+"alts": [
+"LNG"
 ]
 },
 {
@@ -4159,19 +4159,6 @@
 ]
 },
 {
-"t": "MOS",
-"n": "Mosaic Company (The)",
-"s": "Materials",
-"y": "MOS",
-"sh": 317903655.0,
-"shAt": "2026-12-23",
-"ys": "Basic Materials",
-"yn": "The Mosaic Company",
-"alts": [
-"MOS"
-]
-},
-{
 "t": "MSI",
 "n": "Motorola Solutions",
 "s": "Information Technology",
@@ -5118,6 +5105,19 @@
 "yn": "Rockwell Automation, Inc.",
 "alts": [
 "ROK"
+]
+},
+{
+"t": "ROIV",
+"n": "Roivant Sciences",
+"s": "Health Care",
+"y": "ROIV",
+"sh": 724561460.0,
+"shAt": "2026-12-23",
+"ys": "Healthcare",
+"yn": "Roivant Sciences Ltd.",
+"alts": [
+"ROIV"
 ]
 },
 {
