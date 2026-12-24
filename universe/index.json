@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-24T02:58Z",
+ "generatedAt": "2026-12-24T06:26Z",
  "countries": [
   {
    "code": "US",
@@ -35,7 +35,7 @@
    "file": "MX.json",
    "asOf": "2026-12-23",
    "n": 35,
-   "priced": 35
+   "priced": 0
   },
   {
    "code": "BR",
@@ -44,7 +44,7 @@
    "file": "BR.json",
    "asOf": "2026-12-23",
    "n": 76,
-   "priced": 76
+   "priced": 0
   },
   {
    "code": "DE",
