@@ -1,39 +1,39 @@
 {
- "generatedAt": "2026-12-23T06:16Z",
+ "generatedAt": "2026-12-24T02:58Z",
  "countries": [
   {
    "code": "US",
    "name": "United States",
    "index": "S&P 500",
    "file": "US.json",
-   "asOf": "2026-12-21",
+   "asOf": "2026-12-23",
    "n": 503,
-   "priced": 502
+   "priced": 430
   },
   {
    "code": "ES",
    "name": "Spain",
    "index": "IBEX 35",
    "file": "ES.json",
-   "asOf": "2026-12-21",
+   "asOf": "2026-12-23",
    "n": 35,
-   "priced": 34
+   "priced": 1
   },
   {
    "code": "UK",
    "name": "United Kingdom",
    "index": "FTSE 100",
    "file": "UK.json",
-   "asOf": "2026-12-21",
+   "asOf": "2026-12-23",
    "n": 100,
-   "priced": 100
+   "priced": 0
   },
   {
    "code": "MX",
    "name": "Mexico",
    "index": "S&P/BMV IPC",
    "file": "MX.json",
-   "asOf": "2026-12-21",
+   "asOf": "2026-12-23",
    "n": 35,
    "priced": 35
   },
@@ -42,7 +42,7 @@
    "name": "Brazil",
    "index": "Ibovespa",
    "file": "BR.json",
-   "asOf": "2026-12-21",
+   "asOf": "2026-12-23",
    "n": 76,
    "priced": 76
   },
@@ -51,43 +51,43 @@
    "name": "Germany",
    "index": "DAX 40",
    "file": "DE.json",
-   "asOf": "2026-12-21",
+   "asOf": "2026-12-23",
    "n": 40,
-   "priced": 40
+   "priced": 0
   },
   {
    "code": "FR",
    "name": "France",
    "index": "CAC 40",
    "file": "FR.json",
-   "asOf": "2026-12-21",
+   "asOf": "2026-12-23",
    "n": 40,
-   "priced": 40
+   "priced": 0
   },
   {
    "code": "NL",
    "name": "Netherlands",
    "index": "AEX",
    "file": "NL.json",
-   "asOf": "2026-12-21",
+   "asOf": "2026-12-23",
    "n": 25,
-   "priced": 25
+   "priced": 0
   },
   {
    "code": "CH",
    "name": "Switzerland",
    "index": "SMI",
    "file": "CH.json",
-   "asOf": "2026-12-21",
+   "asOf": "2026-12-23",
    "n": 20,
-   "priced": 14
+   "priced": 13
   },
   {
    "code": "JP",
    "name": "Japan",
    "index": "Nikkei 225",
    "file": "JP.json",
-   "asOf": "2026-12-23",
+   "asOf": "2026-12-24",
    "n": 224,
    "priced": 224
   },
@@ -96,7 +96,7 @@
    "name": "Hong Kong",
    "index": "Hang Seng",
    "file": "HK.json",
-   "asOf": "2026-12-23",
+   "asOf": "2026-12-24",
    "n": 85,
    "priced": 85
   }
