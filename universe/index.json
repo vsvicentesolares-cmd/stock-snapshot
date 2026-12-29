@@ -1,12 +1,12 @@
 {
- "generatedAt": "2026-12-26T06:12Z",
+ "generatedAt": "2026-12-29T04:25Z",
  "countries": [
   {
    "code": "US",
    "name": "United States",
    "index": "S&P 500",
    "file": "US.json",
-   "asOf": "2026-12-24",
+   "asOf": "2026-12-28",
    "n": 503,
    "priced": 503
   },
@@ -15,9 +15,9 @@
    "name": "Spain",
    "index": "IBEX 35",
    "file": "ES.json",
-   "asOf": "2026-12-24",
+   "asOf": "2026-12-28",
    "n": 35,
-   "priced": 35
+   "priced": 0
   },
   {
    "code": "UK",
@@ -26,14 +26,14 @@
    "file": "UK.json",
    "asOf": "2026-12-24",
    "n": 100,
-   "priced": 100
+   "priced": 99
   },
   {
    "code": "MX",
    "name": "Mexico",
    "index": "S&P/BMV IPC",
    "file": "MX.json",
-   "asOf": "2026-12-24",
+   "asOf": "2026-12-28",
    "n": 35,
    "priced": 35
   },
@@ -42,16 +42,16 @@
    "name": "Brazil",
    "index": "Ibovespa",
    "file": "BR.json",
-   "asOf": "2026-12-23",
+   "asOf": "2026-12-28",
    "n": 76,
-   "priced": 76
+   "priced": 0
   },
   {
    "code": "DE",
    "name": "Germany",
    "index": "DAX 40",
    "file": "DE.json",
-   "asOf": "2026-12-23",
+   "asOf": "2026-12-28",
    "n": 40,
    "priced": 39
   },
@@ -60,16 +60,16 @@
    "name": "France",
    "index": "CAC 40",
    "file": "FR.json",
-   "asOf": "2026-12-24",
+   "asOf": "2026-12-28",
    "n": 40,
-   "priced": 40
+   "priced": 1
   },
   {
    "code": "NL",
    "name": "Netherlands",
    "index": "AEX",
    "file": "NL.json",
-   "asOf": "2026-12-24",
+   "asOf": "2026-12-28",
    "n": 25,
    "priced": 25
   },
@@ -78,16 +78,16 @@
    "name": "Switzerland",
    "index": "SMI",
    "file": "CH.json",
-   "asOf": "2026-12-23",
+   "asOf": "2026-12-28",
    "n": 20,
-   "priced": 20
+   "priced": 11
   },
   {
    "code": "JP",
    "name": "Japan",
    "index": "Nikkei 225",
    "file": "JP.json",
-   "asOf": "2026-12-25",
+   "asOf": "2026-12-29",
    "n": 224,
    "priced": 224
   },
@@ -96,7 +96,7 @@
    "name": "Hong Kong",
    "index": "Hang Seng",
    "file": "HK.json",
-   "asOf": "2026-12-24",
+   "asOf": "2026-12-29",
    "n": 85,
    "priced": 85
   }
