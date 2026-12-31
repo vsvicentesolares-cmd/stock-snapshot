@@ -1,12 +1,12 @@
 {
- "generatedAt": "2026-12-30T06:50Z",
+ "generatedAt": "2026-12-31T03:03Z",
  "countries": [
   {
    "code": "US",
    "name": "United States",
    "index": "S&P 500",
    "file": "US.json",
-   "asOf": "2026-12-29",
+   "asOf": "2026-12-30",
    "n": 503,
    "priced": 503
   },
@@ -15,7 +15,7 @@
    "name": "Spain",
    "index": "IBEX 35",
    "file": "ES.json",
-   "asOf": "2026-12-29",
+   "asOf": "2026-12-30",
    "n": 35,
    "priced": 1
   },
@@ -24,25 +24,25 @@
    "name": "United Kingdom",
    "index": "FTSE 100",
    "file": "UK.json",
-   "asOf": "2026-12-29",
+   "asOf": "2026-12-30",
    "n": 100,
-   "priced": 100
+   "priced": 0
   },
   {
    "code": "MX",
    "name": "Mexico",
    "index": "S&P/BMV IPC",
    "file": "MX.json",
-   "asOf": "2026-12-29",
+   "asOf": "2026-12-30",
    "n": 35,
-   "priced": 0
+   "priced": 35
   },
   {
    "code": "BR",
    "name": "Brazil",
    "index": "Ibovespa",
    "file": "BR.json",
-   "asOf": "2026-12-29",
+   "asOf": "2026-12-30",
    "n": 76,
    "priced": 0
   },
@@ -51,7 +51,7 @@
    "name": "Germany",
    "index": "DAX 40",
    "file": "DE.json",
-   "asOf": "2026-12-29",
+   "asOf": "2026-12-30",
    "n": 40,
    "priced": 0
   },
@@ -60,7 +60,7 @@
    "name": "France",
    "index": "CAC 40",
    "file": "FR.json",
-   "asOf": "2026-12-29",
+   "asOf": "2026-12-30",
    "n": 40,
    "priced": 0
   },
@@ -69,7 +69,7 @@
    "name": "Netherlands",
    "index": "AEX",
    "file": "NL.json",
-   "asOf": "2026-12-29",
+   "asOf": "2026-12-30",
    "n": 25,
    "priced": 0
   },
@@ -78,9 +78,9 @@
    "name": "Switzerland",
    "index": "SMI",
    "file": "CH.json",
-   "asOf": "2026-12-29",
+   "asOf": "2026-12-30",
    "n": 20,
-   "priced": 6
+   "priced": 9
   },
   {
    "code": "JP",
@@ -96,7 +96,7 @@
    "name": "Hong Kong",
    "index": "Hang Seng",
    "file": "HK.json",
-   "asOf": "2026-12-30",
+   "asOf": "2026-12-31",
    "n": 85,
    "priced": 85
   }
